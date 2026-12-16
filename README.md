@@ -78,6 +78,7 @@ MORE = 1085<br>
 <hr>
 MONEY = 10652<br>
 <hr>
+
 #Program:
 ```
 from itertools import permutations
@@ -107,9 +108,10 @@ if solution:
     print(f'MONEY = {MONEY}')
 else:
     print("No solution found.")
-    ```
+ ```
 
 #Output:
+
 <img width="308" height="206" alt="image" src="https://github.com/user-attachments/assets/7227594c-eb05-4fff-b115-870450b5984a" />
 
 <h2>Result:</h2>
